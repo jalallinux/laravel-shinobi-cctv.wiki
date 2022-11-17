@@ -39,3 +39,9 @@ Scheduled monitor recording
 ```
 record(string $monitorId, DateTime $start, DateTime $end)
 ```
+
+## Iframe
+Fetch monitor iframe html
+```
+iframe(string $monitorId, array $options = ['jquery', 'fullscreen'])
+```
